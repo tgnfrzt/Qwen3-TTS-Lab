@@ -1,0 +1,16 @@
+venv_*/
+.venv/
+venv/
+samples/
+samples.zip
+__pycache__/
+*.py[cod]
+*.wav
+*.mp3
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.log
+.env
